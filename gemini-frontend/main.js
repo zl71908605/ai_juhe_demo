@@ -1,6 +1,4 @@
-const API_KEY = "AIzaSyDHjfz8Iz9eHfIMWLLSuh2S20JHXHCpDx8";
-const API_URL =
-  "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent";
+const API_URL = "/api/chat";
 
 const promptInput = document.getElementById("promptInput");
 const sendBtn = document.getElementById("sendBtn");
@@ -24,19 +22,10 @@ async function callGemini(prompt) {
   const response = await fetch(API_URL, {
     method: "POST",
     headers: {
-      "Content-Type": "application/json",
-      "X-goog-api-key": API_KEY
+      "Content-Type": "application/json"
     },
     body: JSON.stringify({
-      contents: [
-        {
-          parts: [
-            {
-              text: prompt
-            }
-          ]
-        }
-      ]
+      prompt
     })
   });
 
