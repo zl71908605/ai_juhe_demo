@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini 接口调用 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Gemini Flash 调用演示</h1>
+      <p class="desc">输入问题后，点击按钮调用 <code>generateContent</code> 接口。</p>
+
+      <section class="panel">
+        <label for="promptInput">提示词</label>
+        <textarea id="promptInput" rows="4">Explain how AI works in a few words</textarea>
+
+        <div class="actions">
+          <button id="sendBtn">发送请求</button>
+          <span id="statusText" class="status"></span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>返回结果</h2>
+        <pre id="resultText" class="result">等待调用...</pre>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
